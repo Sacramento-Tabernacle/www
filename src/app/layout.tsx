@@ -12,7 +12,7 @@ const inter = Inter({
 
 const TITLE ="Sacramento Tabernacle — A New Church in Sacramento, Launching 2027";
 const DESCRIPTION =
-  "Sacramento Tabernacle is a new church plant in Sacramento, California, launching January 2027. A place of becoming — join the launch team.";
+  "Sacramento Tabernacle is a new church plant in Sacramento, California, launching in 2027. A place of becoming — join the launch team.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -74,7 +74,7 @@ const churchJsonLd = {
   image: `${SITE_URL}/opengraph-image`,
   description: DESCRIPTION,
   slogan: "A place of becoming",
-  foundingDate: "2027-01",
+  foundingDate: "2027",
   areaServed: {
     "@type": "City",
     name: "Sacramento",
