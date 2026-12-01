@@ -84,7 +84,7 @@ export default async function Image() {
               display: "flex",
             }}
           >
-            Launching January 2027
+            Launching 2027
           </div>
         </div>
 

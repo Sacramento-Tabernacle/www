@@ -2,7 +2,7 @@
 
 ## What this is
 
-A pre-launch marketing landing page for **Sacramento Tabernacle**, a church plant launching January 2027. The site is intentionally minimal — it exists to build awareness and direct interested people to a Planning Center form to join the launch team.
+A pre-launch marketing landing page for **Sacramento Tabernacle**, a church plant launching in 2027. The site is intentionally minimal — it exists to build awareness and direct interested people to a Planning Center form to join the launch team.
 
 ## Tech stack
 
@@ -121,7 +121,7 @@ This is a discoverability-driven site. The whole point of the page is to show up
 
 These have more impact than anything in the code, especially for "churches in Sacramento":
 
-1. **Google Business Profile** — create one at business.google.com. Set service area = Sacramento. Mark as "opening soon" with a January 2027 date. Add photos, link to sactabernacle.com.
+1. **Google Business Profile** — create one at business.google.com. Set service area = Sacramento. Mark as "opening soon" once an opening date is confirmed. Add photos, link to sactabernacle.com.
 2. **Google Search Console** — verify the domain, submit `https://sactabernacle.com/sitemap.xml`, monitor coverage and queries.
 3. **Bing Webmaster Tools** — same idea; lower priority than Google but free and easy.
 4. **Backlinks** — reach out to denominational/network sites, partner churches, local Christian directories, and local press to link to the site.

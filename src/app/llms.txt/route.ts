@@ -18,15 +18,15 @@ function build(): string {
 
   return `# Sacramento Tabernacle
 
-> Sacramento Tabernacle is a new church plant in Sacramento, California, launching January 2027. Our vision is "a place of becoming" — a community for people who are on a journey: searching, starting over, or ready to go deeper in their faith. Led by Pastors James and Chelsey Alexander. We are planted through the Assemblies of God.
+> Sacramento Tabernacle is a new church plant in Sacramento, California, launching in 2027. Our vision is "a place of becoming" — a community for people who are on a journey: searching, starting over, or ready to go deeper in their faith. Led by Pastors James and Chelsey Alexander. We are planted through the Assemblies of God.
 
-Sacramento Tabernacle ("Sac Tab") is a pre-launch church in Sacramento, CA. Long before the January 2027 launch, we are gathering, praying, and building a launch team together. If you are looking for a new church in Sacramento, this is a place for people who are in the middle of something — becoming who God made them to be.
+Sacramento Tabernacle ("Sac Tab") is a pre-launch church in Sacramento, CA. Ahead of our 2027 launch, we are gathering, praying, and building a launch team together. If you are looking for a new church in Sacramento, this is a place for people who are in the middle of something — becoming who God made them to be.
 
 ## About
 
 - Name: Sacramento Tabernacle (also known as Sac Tab / Sacramento Tab)
 - Location: Sacramento, California
-- Launch date: January 2027
+- Launch year: 2027
 - Vision: "A place of becoming" — building a Tabernacle where God can dwell among His people
 - Pastors: James and Chelsey Alexander, church planters and Sacramento residents
 - Denomination: Assemblies of God (Pentecostal, Spirit-filled, evangelical)

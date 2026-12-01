@@ -7,7 +7,7 @@ export type Faq = {
 export const faqs: Faq[] = [
   {
     q: "When do you launch?",
-    a: "Sacramento Tabernacle launches January 2027. Between now and then, we're building our launch team, praying together, and getting ready to plant something that lasts.",
+    a: "Sacramento Tabernacle launches in 2027. Between now and then, we're building our launch team, praying together, and getting ready to plant something that lasts.",
   },
   {
     q: "Where will you meet?",

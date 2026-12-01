@@ -19,7 +19,7 @@ export default function Connect() {
             </em>
           </h2>
           <p className="text-delta-stone/70 text-lg leading-relaxed">
-            We&rsquo;re building in the open. Follow along for updates, prayer, and glimpses of what God is doing as we count down to January 2027.
+            We&rsquo;re building in the open. Follow along for updates, prayer, and glimpses of what God is doing as we prepare to launch in 2027.
           </p>
         </div>
 
