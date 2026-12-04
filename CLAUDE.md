@@ -21,10 +21,13 @@ npm run lint   # eslint
 
 ## Current page structure
 
-There are two routes:
+There are five routes:
 
 ```
 /                    → src/app/page.tsx
+/about               → src/app/about/page.tsx
+/contact             → src/app/contact/page.tsx
+/privacy             → src/app/privacy/page.tsx
 /statement-of-faith  → src/app/statement-of-faith/page.tsx
 ```
 
@@ -103,7 +106,8 @@ This is a discoverability-driven site. The whole point of the page is to show up
 - **Sitemap** (`src/app/sitemap.ts`): served at `/sitemap.xml` via Next.js convention. Add an entry here for every new route.
 - **Robots** (`src/app/robots.ts`): served at `/robots.txt` via Next.js convention.
 - **Open Graph image** (`src/app/opengraph-image.tsx`): dynamically generated 1200×630 PNG using brand colors and the Oook headline font. Served at `/opengraph-image`.
-- **`/llms.txt`** (`src/app/llms.txt/route.ts`): a plain-text summary of the church for AI crawlers, generated at build time from `src/lib/faq.ts` and `src/lib/beliefs.ts` so it can't drift from the site. This used to be a static `public/llms.txt` — that file was removed, because a file in `public/` shadows the route and would silently serve stale content.
+- **`/llms.txt`** (`src/app/llms.txt/route.ts`): a plain-text summary of the church for AI crawlers (including explicit "When to Use This" agent guidance), built from `src/lib/markdown.ts`, `src/lib/faq.ts`, `src/lib/beliefs.ts`, and `src/lib/site.ts` so it can't drift from the site.
+- **Markdown content negotiation & agent-friendly 404s** (`src/proxy.ts` + `src/lib/markdown.ts`): requests with `Accept: text/markdown` receive `Content-Type: text/markdown; charset=utf-8` with `Vary: Accept` (and `404` Markdown with recovery links for nonexistent paths), while browser HTML requests receive normal HTML with `Vary: Accept`.
 
 ### Rules to follow when editing
 
@@ -155,7 +159,7 @@ A PDF branding guide is at `docs/brand-guide.pdf` — reference it for color, ty
 
 ## What to avoid
 
-- Don't add pages or routes without discussing with the team — the site is intentionally small (currently `/` and `/statement-of-faith`).
+- Don't add pages or routes without discussing with the team — the site is intentionally small (`/`, `/about`, `/contact`, `/privacy`, and `/statement-of-faith`). Secondary pages are linked discreetly from the footer while staying fully discoverable to crawlers via the sitemap, JSON-LD, and `/llms.txt`.
 - Don't introduce dark backgrounds (`bg-delta-stone`) on the main page — the light cream aesthetic is intentional.
 - Don't add nav links — the navbar is intentionally logo-only. Secondary content (FAQ, Statement of Faith) is reached from the footer nav and from in-section links, deliberately. `/statement-of-faith` being low-profile in the UI is a choice, not an oversight; it stays fully discoverable to crawlers via the sitemap, JSON-LD, and `/llms.txt`.
 - Don't commit the Planning Center form URL until it's confirmed — use the placeholder.

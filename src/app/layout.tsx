@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { CONTACT_EMAIL, SITE_URL, SITE_NAME } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -70,23 +70,51 @@ const churchJsonLd = {
   name: SITE_NAME,
   alternateName: ["Sac Tab", "Sacramento Tab"],
   url: SITE_URL,
+  email: CONTACT_EMAIL,
   logo: `${SITE_URL}/logos/logo-black.png`,
   image: `${SITE_URL}/opengraph-image`,
   description: DESCRIPTION,
   slogan: "A place of becoming",
   foundingDate: "2027",
-  areaServed: {
-    "@type": "City",
-    name: "Sacramento",
-    containedInPlace: {
-      "@type": "State",
-      name: "California",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Sacramento",
+    addressRegion: "CA",
+    addressCountry: "US",
+  },
+  areaServed: [
+    {
+      "@type": "City",
+      name: "Sacramento",
+      containedInPlace: {
+        "@type": "State",
+        name: "California",
+      },
     },
+    {
+      "@type": "AdministrativeArea",
+      name: "Sacramento County",
+      containedInPlace: {
+        "@type": "State",
+        name: "California",
+      },
+    },
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "general inquiries",
+    email: CONTACT_EMAIL,
+    url: `${SITE_URL}/contact`,
+    areaServed: "US-CA",
+    availableLanguage: "English",
   },
   founder: {
     "@type": "Person",
     name: "James Alexander",
     jobTitle: "Founding Pastor",
+    description:
+      "Founding pastor of Sacramento Tabernacle, planting an Assemblies of God church in the Sacramento, California area alongside his wife Chelsey after ten years of ministry.",
+    url: `${SITE_URL}/#pastor`,
   },
   memberOf: {
     "@type": "Organization",
@@ -109,7 +137,7 @@ const churchJsonLd = {
     "https://www.instagram.com/sactabernacle/",
     "https://www.facebook.com/profile.php?id=61591153104635",
   ],
-  // TODO: add `address` (PostalAddress) and `geo` once a meeting location is confirmed.
+  // TODO: add `streetAddress`, `postalCode`, and `geo` once a meeting location is confirmed.
 };
 
 export default function RootLayout({

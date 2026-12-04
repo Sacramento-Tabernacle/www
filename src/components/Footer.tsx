@@ -53,7 +53,34 @@ export default function Footer() {
             ))}
           </nav>
 
-          <p className="text-delta-stone/60 text-xs sm:text-right">© 2026 Sacramento Tabernacle. Becoming like Jesus.</p>
+          <div className="flex flex-col items-center sm:items-end">
+            <p className="text-delta-stone/60 text-xs">
+              © 2026 Sacramento Tabernacle &middot; Sacramento, CA
+            </p>
+            <nav
+              aria-label="Church information"
+              className="flex items-center gap-4 text-xs text-delta-stone/60"
+            >
+              <Link
+                href="/about"
+                className="inline-flex min-h-[44px] items-center hover:text-sycamore transition-colors duration-200"
+              >
+                About
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex min-h-[44px] items-center hover:text-sycamore transition-colors duration-200"
+              >
+                Contact
+              </Link>
+              <Link
+                href="/privacy"
+                className="inline-flex min-h-[44px] items-center hover:text-sycamore transition-colors duration-200"
+              >
+                Privacy
+              </Link>
+            </nav>
+          </div>
         </div>
       </div>
     </footer>

@@ -9,3 +9,12 @@
 export const SITE_URL = "https://www.sactabernacle.com";
 
 export const SITE_NAME = "Sacramento Tabernacle";
+
+export const CONTACT_EMAIL = "info@sactabernacle.com";
+
+export const CHURCH_LINKS = {
+  launchTeam: "https://sactabernacle.churchcenter.com/people/forms/1224240",
+  prayerRequest: "https://sactabernacle.churchcenter.com/people/forms/1272182",
+  giving: "https://sactabernacle.churchcenter.com/giving/to/general-tithes-offerings",
+  events: "https://sactabernacle.churchcenter.com/registrations/events",
+} as const;
